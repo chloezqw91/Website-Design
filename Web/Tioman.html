@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html>
+    <!--A page for Tioman Island-->
+    <!--insert style in head-->
+<head>
+    <!--Responsive Website-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css"><!--external link for css style-->
+    <title>Tioman Island</title>
+
+    <!--Style the page-->
+    <style>
+        h1 {
+        text-align: center;
+        font-size: 2.8rem;
+        margin-bottom: 10px;
+        }
+        
+        #CH {
+        text-align: center;
+        }
+
+        p {
+        font-size: 1.2rem;
+        }
+
+        body{ 
+        background-color: lightgrey;
+        color: rgb(73, 73, 73);
+        }
+
+        section{
+        padding: 5px 5px;
+        max-width: 1000px;
+        margin: auto;
+        }
+            
+        /* Carousel container */
+        .carousel {
+        position: relative;
+        width: 80%;
+        max-width: 600px;
+        margin: 30px auto;
+        overflow: hidden;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        /* Slides wrapper */
+        .slides {
+        display: flex;
+        transition: transform 0.8s ease-in-out;
+        }
+
+        /* Each image */
+        .slides img {
+        width: 100%;
+        height: auto;
+        }
+        
+        /* Second carousel */
+        .carousel2 {
+        position: relative;
+        width: 80%;
+        max-width: 600px;
+        margin: 30px auto;
+        overflow: hidden;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .slides2 {
+        display: flex;
+        transition: transform 0.8s ease-in-out;
+        }
+
+        .slides2 img {
+        width: 100%;
+        height: 400px;
+        object-fit: cover;
+        flex-shrink: 0;
+        }
+
+        img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 10px;
+        }
+
+        
+    </style>
+</head>
+
+    <!--Tioman Island-->
+<body>
+    <header>
+        <img src="pahang-icon.png" alt="Pahang Icon" class="icon">
+    </header>
+
+  <nav>
+    <!--button on nav bar-->
+    
+    <a href="homepage.html">Home</a>
+    <a href="travel info.html"> Travel Info</a>
+
+    <!--drop down menu for destinations-->
+    <div class="dropdown">
+      <button class="dropbtn">Destination 
+        <div class="dropdown-content">
+          
+
+          <!--button inside menu-->
+          <a href="Taman Negara National Park.html">National Park</a>
+          <a href="Cameron Highlands.html">Cameron Highlands</a>
+          <a href="Tioman.html">Tioman Island</a>
+          <a href="genting highland.html">Genting Highlands</a>
+        </div>
+      </div>
+      </button>
+
+      <a href="feedback .html">Feedback</a>
+      
+  </nav>
+ 
+        <h1>Welcome to Tioman Island</h1>
+  
+
+    <!--Image Slideshow-->
+    <div class="carousel">
+        <div class="slides">
+            <!--Image of Tioman Island-->
+            <img src="image/TI4.jpg" 
+                 alt="Tioman Island">                 
+                
+            <img src="image/TI 1.jpg"
+                 alt="Tioman Island"> 
+
+            <img src="image/TI 2.png"
+                 alt="Tioman Island"> 
+
+            <img src="image/TI 3.jpg"
+                 alt="Tioman Island">
+                 
+        </div>
+    </div>
+
+    <!--Content-->
+    <section>
+        <hr>
+        <!--A brief introduction-->
+        <h2>About Tioman Island</h2>     
+        <p>
+           <b>Tioman Island</b> is a small but stunning island located off the east coast of Peninsular Malaysia, in the state of Pahang, within the South China Sea. It’s famous for its clear turquoise waters, lush rainforests, coral reefs, and laid-back island vibe, making it one of Malaysia’s top tropical getaways. 
+        </p>
+        
+    </section>
+
+    <section>
+        <hr>
+        <!--1st Main Content-->
+        <h2>Wildlife & Nature</h2>
+        <p>
+            Tioman Island’s lush rainforest and vibrant marine ecosystem make it one of Malaysia’s natural treasures. The island is home to monkeys, monitor lizards, and hornbills, while its surrounding coral reefs shelter sea turtles, reef sharks, and colorful tropical fish. With pristine beaches, waterfalls, and dense jungle, Tioman offers a rare harmony between land and sea, preserving the timeless beauty of Malaysia’s natural world.
+        </p>
+        
+    </section>
+
+    <section>
+        <hr>
+        <!--2nd Main Content-->
+        <h2>Activities</h2>
+        <ul>
+            <li>
+                <b>Snorkeling & Diving:</b> Marine life includes turtles, reef sharks, clownfish, and colorful corals.
+            </li>
+
+            <li>
+                <b>Jungle Trekking:</b> Explore trails through Tioman’s dense rainforest — you might spot monitor lizards, monkeys, or even flying foxes.
+            </li>
+
+            <li>
+                <b>Waterfalls:</b> Asah Waterfall (Mukut Village) — one of the island’s most scenic natural spots.
+            </li>
+
+            <li>
+                <b>Turtle Conservation:</b> Visit the Juara Turtle Project, which focuses on protecting sea turtle nests and educating visitors.
+            </li>
+
+            <li>
+                <b>Beach Sports：</b> Glide through clear waters in a kayak, feel the thrill of jet-skiing or catch the breeze while windsurfing.
+            </li>
+        </ul>
+    </section>
+
+    <!--Second Image Slideshow (Activities section)-->
+    <div class="carousel2">
+        <div class="slides2">
+            <img src="image/Diving.jpg" alt="Activity 1 - Snorkeling & Diving">                 
+            <img src="image/Jungle Trekking.jpg" alt="Activity 2 - Jungle Trekking">
+            <img src="image/Waterfalls.jpg" alt="Activity 3 - Waterfalls">
+            <img src="image/Turtle Conservation.webp" alt="Activity 4 - Turtle Conservation">
+            <img src="image/Beach Sports.jpg" alt="Activity 5 - Beach Sports">
+        </div>
+    </div>
+
+    <section>
+        <hr>
+        <h2>Get in Touch</h2>
+        <p>
+            📍 86800 Pulau Tioman,Pahang, Malaysia<br>
+            🌐 Government website: https://share.google/qzSRSdKA8AiGpA3RL <br>
+            📞 Phone: 09-4192000/ 09-4133179 <br>
+        </p>
+    </section>
+
+    <!--Educational disclaimer-->
+    <div class="disclaimer2"><p class="disclaimer">This site is for educational purposes only</p></div>
+
+    <script>
+    // JavaScript for Image Slideshow
+    document.addEventListener("DOMContentLoaded", () => {
+      const slides = document.querySelector('.slides');
+      const images = document.querySelectorAll('.slides img');
+      const total = images.length;
+      let index = 0;
+
+      function nextSlide() {
+        index = (index + 1) % total;
+        slides.style.transform = `translateX(${-index * 100}%)`;
+      }
+
+      setInterval(nextSlide, 3000); // changes every 3 seconds
+    });
+    </script>
+
+    <script>
+    // Second JavaScript Image Slideshow (independent)
+    document.addEventListener("DOMContentLoaded", () => {
+        const slides2 = document.querySelector('.slides2');
+        const images2 = document.querySelectorAll('.slides2 img');
+        const total2 = images2.length;
+        let index2 = 0;
+
+        function nextSlide2() {
+            index2 = (index2 + 1) % total2;
+            slides2.style.transform = `translateX(${-index2 * 100}%)`;
+        }
+
+        setInterval(nextSlide2, 3000); // changes every 3 seconds
+    });
+    </script>
+</body>
+</html>

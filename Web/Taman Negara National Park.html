@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html>
+    <!--A page for Taman Negara National Park-->
+    <!--insert style in head-->
+<head>
+    <!--Responsive Website-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css"><!--external link for css style-->
+    <title>Taman Negara National Park</title>
+
+    <!--Style the page-->
+    <style>
+        h1 { 
+        text-align: center;
+        font-size: 2.8rem;
+        margin-bottom: 10px;
+        }
+
+        #TNNP {
+        text-align: center;
+        }
+
+        p {
+        font-size: 1.2rem;
+        }
+
+        section{
+        padding: 5px 5px;
+        max-width: 1000px;
+        margin: auto;
+        }
+            
+        /* Carousel container */
+        .carousel {
+        position: relative;
+        width: 80%;
+        max-width: 600px;
+        margin: 30px auto;
+        overflow: hidden;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        /* Slides wrapper */
+        .slides {
+        display: flex;
+        transition: transform 0.8s ease-in-out;
+        }
+
+        /* Each image */
+        .slides img {
+        width: 100%;
+        height: auto;
+        }
+        
+        /* Second carousel */
+        .carousel2 {
+        position: relative;
+        width: 80%;
+        max-width: 600px;
+        margin: 30px auto;
+        overflow: hidden;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        /* Slides wrapper */
+        .slides2 {
+        display: flex;
+        transition: transform 0.8s ease-in-out;
+        }
+
+        /* Each image */
+        .slides2 img {
+        width: 100%;
+        height: 400px;
+        object-fit: cover;
+        }
+
+        /*style image to match slideshow box*/
+        img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 10px;
+        }
+
+        
+    </style>
+</head>
+
+    <!--Taman Negara National Park-->
+<body>
+
+     <header>
+    <img src="pahang-icon.png" alt="Pahang Icon" class="icon">
+  </header>
+
+  <nav>
+    <!--button on nav bar-->
+    
+    <a href="homepage.html">Home</a>
+    <a href="travel info.html"> Travel Info</a>
+
+    <!--drop down menu for destinations-->
+    <div class="dropdown">
+      <button class="dropbtn">Destination 
+        <div class="dropdown-content">
+          
+
+          <!--button inside menu-->
+          <a href="Taman Negara National Park.html">National Park</a>
+          <a href="Cameron Highlands.html">Cameron Highlands</a>
+          <a href="Tioman.html">Tioman Island</a>
+          <a href="genting highland.html">Genting Highlands</a>
+        </div>
+      </div>
+      </button>
+
+      <a href="feedback .html">Feedback</a>
+      
+  </nav>
+    
+        <h1>Welcome to Taman Negara</h1>
+        <p id="TNNP">Malaysia's Ancient Rainforest</p>
+    
+    <!--Image Slideshow-->
+    <div class="carousel">
+        <div class="slides">
+            <!--Image of Taman Negara-->
+            <img src="image/TNNP 1.jpeg" 
+                 alt="Taman Negara National Park">                 
+                
+            <img src="image/TNNP 2.jpg"
+                 alt="Taman Negara National Park"> 
+
+            <img src="image/TNNP 3.jpg"
+                 alt="Taman Negara National Park"> 
+
+            <img src="image/TNNP 4.jpg"
+                 alt="Taman Negara National Park">
+                 
+        </div>
+    </div>
+
+    <!--Content-->
+    <section>
+        <hr>
+        <!--A brief introduction-->
+        <h2>About Taman Negara National Park</h2>     
+        <p>
+           <b>Taman Negara National Park</b> is Malaysia's oldest and largest national park, covering about <b>4,343 square kilometers</b> across Pahang, Kelantan, and Terengganu. Believed to be over <b>130 million years old</b>, it is one of the world's oldest tropical rainforests. The park is home to diverse wildlife such as tigers, elephants, and hornbills, and offers activities like jungle trekking, canopy walks, and river cruises. Taman Negara stands as a symbol of Malaysia's rich natural heritage and ecological diversity.
+        </p>
+        
+    </section>
+
+    <section>
+        <hr>
+        <!--1st Main Content-->
+        <h2>Wildlife & Nature</h2>
+        <p>
+            Taman Negara's vast rainforest supports an extraordinary range of life, making it <b>one of the most biodiverse areas in Southeast Asia.</b> The park is home to rare and endangered animals such as the <b>Malayan tiger, Asian elephant, and Malayan tapir, along with over 300 species of birds.</b> Its dense vegetation, ancient trees, and flowing rivers create a thriving ecosystem that has remained <b>largely untouched for millions of years</b>, offering visitors a glimpse into the beauty and balance of Malaysia's natural environment.
+        </p>
+        
+    </section>
+
+    <section>
+        <hr>
+        <!--2nd Main Content-->
+        <h2>Activities</h2>
+        <ul>
+            <li>
+                <b>Canopy Walkway:</b> Walk above the treetops and enjoy stunning jungle views in Malaysia's National Park.
+            </li>
+
+            <li>
+                <b>River Cruise to Lata Berkoh:</b> Take a scenic boat ride along the Tembeling River to the beautiful Lata Berkoh.
+            </li>
+
+            <li>
+                <b>Jungle Trekking:</b> Explore lush rainforest trails and discover diverse wildlife and plants.
+            </li>
+
+            <li>
+                <b>Night Safari:</b> Experience the jungle at night and spot nocturnal animals in the wild.
+            </li>
+
+            <li>
+                <b>Orang Asli Village:</b> Visit the Batek tribe and learn about their traditional way of life.
+            </li>
+        </ul>
+    </section>
+
+    <!--Second Image Slideshow (Activities section)-->
+    <div class="carousel2">
+        <div class="slides2">
+            <img src="image/TNNP Canopy.jpeg" alt="Activity 1 - Canopy Walk">                 
+            <img src="image/TNNP River Cruise.jpg" alt="Activity 2 - River Cruise">
+            <img src="image/TNNP Jungle Trekking.jpg" alt="Activity 3 - Jungle Trekking">
+            <img src="image/TNNP Night Safari.jpg" alt="Activity 4 - Night Safari">
+            <img src="image/TNNP Orang Asli Village.jpg" alt="Activity 5 - Orang Asli Village">
+        </div>
+    </div>
+
+    <section>
+        <hr>
+        <h2>Get in Touch</h2>
+        <p>
+            📍 Taman Negara National Park, 27000 Kuala Tahan, Pahang, Malaysia<br>
+            📧 Email: webmaster@wildlife.gov.my<br>
+            📞 Phone: 03-9086 6800 / 03-9075 2873 <br>
+        </p>
+    </section>
+
+    <script>
+    // JavaScript for Image Slideshow
+    document.addEventListener("DOMContentLoaded", () => {
+      const slides = document.querySelector('.slides');
+      const images = document.querySelectorAll('.slides img');
+      const total = images.length;
+      let index = 0;
+
+      function nextSlide() {
+        index = (index + 1) % total;
+        slides.style.transform = `translateX(${-index * 100}%)`;
+      }
+
+      setInterval(nextSlide, 3000); // changes every 3 seconds
+    });
+    </script>
+
+    <script>
+    // Second JavaScript Image Slideshow (independent)
+    document.addEventListener("DOMContentLoaded", () => {
+        const slides2 = document.querySelector('.slides2');
+        const images2 = document.querySelectorAll('.slides2 img');
+        const total2 = images2.length;
+        let index2 = 0;
+
+        function nextSlide2() {
+            index2 = (index2 + 1) % total2;
+            slides2.style.transform = `translateX(${-index2 * 100}%)`;
+        }
+
+        setInterval(nextSlide2, 3000); // changes every 3 seconds
+    });
+    </script>
+
+    <p class="disclaimer">This site is for educational purposes only</p>
+    
+</body>
+</html>

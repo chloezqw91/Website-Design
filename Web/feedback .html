@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css"><!--external link for css style-->
+    <style>
+    html {
+        background-color: lightgray;
+        color: rgb(73, 73, 73);
+        }
+    form {
+        background-color:white;
+        padding:30px;
+        margin: auto; 
+        border: 1px solid rgb(0, 0, 0);
+        border-radius: 10px;
+        font-size: 20px;
+        max-width: 500px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        text-align: left;
+        }
+
+    textarea {
+        resize: vertical;
+        min-height: 150px;
+        width: 100%;    
+        border-radius: 20px;
+        } 
+
+    input {
+        resize: vertical;
+        min-height: 25px;
+        width: 100%; 
+        border-radius: 10px;
+        border:solid 1px;
+    }
+    select{
+        font-size:16px;
+        border-radius:20px;
+    }
+    label{
+        text-align:left;
+        font-weight: bold;
+    }
+
+    input[type="submit"]{
+        background-color:rgb(210, 242, 255)
+    }
+
+    </style>
+</head>
+<body>
+    <header>
+        <img src="pahang-icon.png" alt="Pahang Icon" class="icon">
+    </header>
+
+  <nav>
+    <!--button on nav bar-->
+    
+    <a href="homepage.html">Home</a>
+    <a href="travel info.html"> Travel Info</a>
+
+    <!--drop down menu for destinations-->
+    <div class="dropdown">
+      <button class="dropbtn">Destination 
+        <div class="dropdown-content">
+          
+
+          <!--button inside menu-->
+          <a href="Taman Negara National Park.html">National Park</a>
+          <a href="Cameron Highlands.html">Cameron Highlands</a>
+          <a href="Tioman.html">Tioman Island</a>
+          <a href="genting highland.html">Genting Highlands</a>
+        </div>
+      </div>
+      </button>
+
+      <a href="feedback .html">Feedback</a>
+      
+  </nav>
+    <h1>Feedback</h1>
+    <br><br>
+    <form>
+        <label for="fname">Name:</label><br>
+        <input type="text" id="name" name="name" vale=""><br><br>
+
+        <label for="lname">Email:</label><br>
+        <input type="text" id="email" name="email" value=""><br><br>
+
+        <label for="feedback_type">Feedback Type:</label>
+        <select id="feedback_type" name="feedback_type">
+            <option value="general">General Feedback</option>
+            <option value="suggestion">Suggestion</option>
+            <option value="bug">Bug Report</option>
+            <option value="complaint">Complaint</option>
+        </select>
+        <br><br>
+
+        <label for="fname">Comments:</label><br>
+        <textarea rows="4" id="comments" name="comments" vale=""></textarea><br><br>
+        <input type="submit" value="Send">
+    </form>
+</body>
+</html>

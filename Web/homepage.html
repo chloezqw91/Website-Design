@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Pahang</title>
+</head>
+
+<style>
+  /*Carousel container - full width*/
+  .carousel {
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+    margin: 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  }
+  /*Slides wrapper*/
+  .slides {
+    display: flex;
+    transition: transform 0.8s ease-in-out;
+  }
+  /*Each image*/
+  .slides img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+  section {
+    padding: 20px 5px;
+    max-width: 1000px;
+    margin: 0.5em;
+    margin-left: 3em;
+  }
+  /*card section*/
+  .card-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 120px;
+    justify-content: center;
+    align-items: start;
+    margin-top: 30px;
+    margin-bottom: 60px;
+    padding: 0 40px;
+  }
+  .card {
+    text-decoration: none;
+    color: black;
+    background: white;
+    width: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+  }
+  .card-text {
+    padding: 15px;
+  }
+  .card-text h4 {
+    color: gray;
+    font-weight: normal;
+    margin: 0;
+  }
+  .card-text h3 {
+    margin-top: 5px;
+    font-size: 1.1em;
+    font-weight: bold;
+    color: rgb(73, 73, 73);
+  }
+  /*Hover animation*/
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+  }
+</style>
+
+<body>
+
+  <header>
+    <img src="pahang-icon.png" alt="Pahang Icon" class="icon">
+  </header>
+
+  <nav>
+    <a href="homepage.html">Home</a>
+    <a href="travel info.html">Travel Info</a>
+
+    <div class="dropdown">
+      <button class="dropbtn">Destination</button>
+      <div class="dropdown-content">
+        <a href="Taman Negara National Park.html">National Park</a>
+        <a href="Cameron Highlands.html">Cameron Highlands</a>
+        <a href="Tioman.html">Tioman Island</a>
+        <a href="genting highland.html">Genting Highlands</a>
+      </div>
+    </div>
+
+    <button id="aboutBtn" class="dropbtn">About Us</button>
+    <a href="feedback .html">Feedback</a>
+  </nav>
+
+  <!--display images-->
+  <div class="carousel">
+    <div class="slides">
+      <img src="image/taman negara.jpg" alt="Tioman Island">
+      <img src="image/Cameron_highlans.png" alt="Cameron highland">
+      <img src="image/tioman island.png" alt="Tioman Beach">
+      <img src="image/genting highland.jpg" alt="Genting highland">
+    </div>
+  </div>
+
+  <script>
+    //JavaScript for Image Slideshow
+    document.addEventListener("DOMContentLoaded", () => {
+      const slides = document.querySelector('.slides');
+      const images = document.querySelectorAll('.slides img');
+      const total = images.length;
+      let index = 0;
+
+      function nextSlide() {
+        index = (index + 1) % total;
+        slides.style.transform = `translateX(${-index * 100}%)`;
+      }
+
+      setInterval(nextSlide, 3000);
+    });
+
+    /*smooth scroll for About Us*/
+    document.getElementById("aboutBtn").addEventListener("click", () => {
+      document.querySelector("footer").scrollIntoView({ behavior: "smooth" });
+    });
+  </script>
+
+  <section>
+    <br><br><hr><br>
+    <h2>About Pahang – Nature’s Treasure in Malaysia</h2>
+
+    <p>
+      Located in the heart of Peninsular Malaysia,<br>
+      Pahang is a haven of natural beauty and adventure.<br>
+      From the cool hills of Cameron Highlands to the beaches of Cherating and the lush Taman Negara rainforest,<br>
+      Pahang offers endless charm for every traveler.
+    </p>
+
+    <br><hr><br>
+
+    <h2>Destination to visit in Pahang</h2>
+
+    <div class="card-container">
+      <a href="Taman Negara National Park.html" class="card">
+        <img src="image/taman negara1.jpg" alt="Taman Negara">
+        <div class="card-text">
+          <h4>Pahang, Malaysia</h4>
+          <h3>Taman Negara National Park</h3>
+        </div>
+      </a>
+
+      <a href="Cameron Highlands.html" class="card">
+        <img src="image/Cameron_highlands1.jpg" alt="Cameron Highlands">
+        <div class="card-text">
+          <h4>Pahang, Malaysia</h4>
+          <h3>Cameron Highlands</h3>
+        </div>
+      </a>
+
+      <a href="Tioman.html" class="card">
+        <img src="image/tioman island 1.jpg" alt="Tioman Island">
+        <div class="card-text">
+          <h4>Pahang, Malaysia</h4>
+          <h3>Tioman Island</h3>
+        </div>
+      </a>
+
+      <a href="genting highland.html" class="card">
+        <img src="image/genting highland1.jpeg" alt="Genting Highlands">
+        <div class="card-text">
+          <h4>Pahang, Malaysia</h4>
+          <h3>Genting Highlands</h3>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <div id="contact">
+      <p>
+        <br><b>Contact Us</b><br><br>
+        📍3, Jalan Austin Heights Utama, Taman Mount Austin,<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        81100 Johor Bahru, Johor Darul Ta'zim<br>
+        📞Phone: 016-000 0000 / 017-000 0000
+      </p>
+    </div>
+
+    <div id="hours">
+      <br><b>Operating Hours:</b><br><br>
+      Monday-Friday: 8:00a.m. - 6:00p.m.<br>
+      Sunday & Saturday closed
+    </div>
+  </footer>
+  
+  <p class="disclaimer">This site is for educational purposes only</p>
+
+</body>
+</html>

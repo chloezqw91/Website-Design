@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <!--Responsive Website-->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Travel Infomation</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <style>
+        .heading1{
+            text-align: center;
+        }
+
+        .paragraph1{
+            text-align: center;
+        }
+        
+        body{ 
+        background-color: lightgrey;
+        color: rgb(73, 73, 73);
+        }
+
+        section{
+        padding: 20px 5px;
+        max-width: 1000px;
+        margin: auto;
+  }
+            
+        /* Carousel container */
+        .carousel {
+        position: relative;
+        width: 80%;
+        max-width: 600px;
+        margin: 30px auto;
+        overflow: hidden;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        /* Slides wrapper */
+        .slides {
+        display: flex;
+        transition: transform 0.8s ease-in-out;
+        }
+
+        /* Each image */
+        .slides img {
+        width: 100%;
+        height: auto;
+        }
+        
+        /* Second carousel */
+        .carousel2 {
+        position: relative;
+        width: 80%;
+        max-width: 600px;
+        margin: 30px auto;
+        overflow: hidden;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .slides2 {
+        display: flex;
+        transition: transform 0.8s ease-in-out;
+        }
+
+        .slides2 img {
+        width: 100%;
+        height: 400px;
+        object-fit: cover;
+        }
+
+        img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 10px;
+        }
+
+        #pahang_map {
+        max-width: 93%;
+        height: auto;  
+        }
+    </style>
+
+    <body>
+        <!--icon on header-->
+        <header>
+            <img src="pahang-icon.png" alt="Pahang Icon" class="icon">
+          </header>
+        
+          <nav>
+            <!--button on nav bar-->
+            <a href="homepage.html">Home</a>
+            <a href="travel info.html"> Travel Info</a>
+        
+            <!--drop down menu for destinations-->
+            <div class="dropdown">
+              <button class="dropbtn">Destination 
+                <div class="dropdown-content">
+                
+                  <!--button inside menu-->
+                  <a href="Taman Negara National Park.html">National Park</a>
+                  <a href="Cameron Highlands.html">Cameron Highlands</a>
+                  <a href="Tioman.html">Tioman Island</a>
+                  <a href="genting highland.html">Genting Highlands</a>
+                </div>
+              </div>
+            </button>
+            <a href="feedback .html">Feedback</a>
+          </nav>
+
+
+          <br><h1 class="heading1">Travel Information Of Pahang</h1>
+
+    <!--Image Slideshow-->
+    <div class="carousel">
+        <div class="slides">
+            <!--Image of Pahang-->
+            <img src="image/Pahang 1.jpg" 
+                 alt="Pahang">                 
+                
+            <img src="image/TNNP River Cruise.jpg"
+                 alt="Pahang"> 
+
+            <img src="image/Pahang 2.jpeg"
+                 alt="Pahang">
+        </div>
+    </div>
+        
+    <!--Content-->
+    <section>
+        <hr>
+        <!--A brief introduction-->
+        <h2>Overview of Pahang</h2>
+        <p>
+            <b>Pahang is the largest state in Peninsular Malaysia</b>, and possibly the largest hidden gem for tourists to Malaysia. Pahang isn’t famous for its cities, but its majestic mountain ranges, lush rainforests, and immaculate beaches make it worth visiting. Traveling to Pahang is great throughout the year, <b>except for December which experiences increased rainfall.</b> Planning a vacation to Pahang should be done early to avoid any last-minute mishaps that can dampen the entire trip.
+
+            Pahang offers diverse attractions that are great for the entire family. The most favorite attraction of the city is its beaches which are filled with white sand and blue waters. A wide range of nature spots that showcase the rainforest plus scenery of the area is also available.
+        </p>
+        <br><hr>
+
+        <h2>What to Eat in Pahang</h2>
+        <p>
+            Pahang has a wide variety of local delicacies that will leave your taste buds tantalized. The local cuisine comprises arresting aromas and unique flavors that give visitors an unforgettable experience. Some of the indigenous foods include Laksa Pahang which is a mix of thick rice noodles and meat in a spicy gravy, and Ikan Patin or the Malysian Catfish . Fish crackers which are known as keropok lekor are also popular among locals and international travelers. If you have a sweet tooth, then a taste of diraja pudding and akok beserah will be the best option for you.
+        </p><br>
+
+        
+        <h2>Where to Stay in Pahang</h2>
+        <p>
+            The attractions in Pahang are quite spread out across the state, so to maximise your vacation here do spend your nights at different places. There are several classy beach resorts you can check into, or try a homestay and other kampung experiences in the different towns that make up the attractions in Pahang.
+        </p><br><hr><br>
+
+        <h2>Map of Pahang</h2><br>
+        <img src="image/Pahang Map.jpg" alt="Pahang Map" id="pahang_map">
+
+    </section>
+
+
+
+
+            <script>
+                // JavaScript for Image Slideshow
+                document.addEventListener("DOMContentLoaded", () => {
+                  const slides = document.querySelector('.slides');
+                  const images = document.querySelectorAll('.slides img');
+                  const total = images.length;
+                  let index = 0;
+            
+                  function nextSlide() {
+                    index = (index + 1) % total;
+                    slides.style.transform = `translateX(${-index * 100}%)`;
+                  }
+            
+                  setInterval(nextSlide, 3000); // changes every 3 seconds
+                });
+                </script>
+            
+                <script>
+                // Second JavaScript Image Slideshow (independent)
+                document.addEventListener("DOMContentLoaded", () => {
+                    const slides2 = document.querySelector('.slides2');
+                    const images2 = document.querySelectorAll('.slides2 img');
+                    const total2 = images2.length;
+                    let index2 = 0;
+            
+                    function nextSlide2() {
+                        index2 = (index2 + 1) % total2;
+                        slides2.style.transform = `translateX(${-index2 * 100}%)`;
+                    }
+            
+                    setInterval(nextSlide2, 3000); // changes every 3 seconds
+                });
+            </script>
+
+    <section>
+        <hr>
+        <h2>Get in Touch</h2>
+        <p>
+            📍 Pahang, Malaysia<br>
+            📧 Email: webmast@pahang.gov.my.<br>
+            📞 Phone: 04-2933 3348 / 03-1029 4887 <br>
+        </p>
+    </section>
+    <p class="disclaimer">This site is for educational purposes only</p>
+    </body>
+</html>

@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html>
+    <!--A page for Cameron Highlands-->
+    <!--insert style in head-->
+<head>
+    <!--Responsive Website-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css"><!--external link for css style-->
+    <title>Cameron Highlands</title>
+
+    <!--Style the page-->
+    <style>
+        h1 {
+        text-align: center;
+        font-size: 2.8rem;
+        margin-bottom: 10px;
+        }
+        
+        #CH {
+        text-align: center;
+        }
+
+        p {
+        font-size: 1.2rem;
+        }
+
+        body{ 
+        background-color: lightgrey;
+        color: rgb(73, 73, 73);
+        }
+
+        section{
+        padding: 5px 5px;
+        max-width: 1000px;
+        margin: auto;
+        }
+            
+        /* Carousel container */
+        .carousel {
+        position: relative;
+        width: 80%;
+        max-width: 600px;
+        margin: 30px auto;
+        overflow: hidden;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        /* Slides wrapper */
+        .slides {
+        display: flex;
+        transition: transform 0.8s ease-in-out;
+        }
+
+        /* Each image */
+        .slides img {
+        width: 100%;
+        height: auto;
+        }
+        
+        /* Second carousel */
+        .carousel2 {
+        position: relative;
+        width: 80%;
+        max-width: 600px;
+        margin: 30px auto;
+        overflow: hidden;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .slides2 {
+        display: flex;
+        transition: transform 0.8s ease-in-out;
+        }
+
+        .slides2 img {
+        width: 100%;
+        height: 400px;
+        object-fit: cover;
+        }
+
+        img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 10px;
+        }
+
+        /* Current weather card */
+        .weather-card {
+        background: white;
+        padding: 20px;
+        margin: 20px auto;
+        width: 250px;
+        text-align: center;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .weather-card h3 {
+        margin-bottom: 10px;
+        font-size: 1.4rem;
+        }
+
+        .weather-icon {
+        width: 100px;
+        height: 100px;
+        }
+
+        .temp {
+        font-size: 2rem;
+        font-weight: bold;
+        margin: 5px 0;
+        }
+
+        .condition {
+        text-transform: capitalize;
+        margin-bottom: 10px;
+        }
+
+        .details p {
+        margin: 3px 0;
+        font-size: 0.9rem;
+        }
+
+        /* Forecast container */
+        #forecast_cameron {
+        text-align: center;
+        margin-top: 20px;
+        }
+
+        .forecast-container {
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+        flex-wrap: wrap;
+        }
+
+        .forecast-card {
+        background: white;
+        width: 120px;
+        padding: 15px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        .forecast-card .day {
+        font-weight: bold;
+        margin-bottom: 8px;
+        }
+
+        .forecast-icon {
+        width: 60px;
+        }
+
+        .forecast-card .temp {
+        font-size: 1.2rem;
+        font-weight: bold;
+        margin: 5px 0;
+        }
+
+        .forecast-card .condition {
+        text-transform: capitalize;
+        font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+    <!--Cameron Highlands-->
+<body>
+
+     <header>
+        <img src="pahang-icon.png" alt="Pahang Icon" class="icon">
+    </header>
+
+  <nav>
+    <!--button on nav bar-->
+    
+    <a href="homepage.html">Home</a>
+    <a href="travel info.html"> Travel Info</a>
+
+    <!--drop down menu for destinations-->
+    <div class="dropdown">
+      <button class="dropbtn">Destination 
+        <div class="dropdown-content">
+          
+
+          <!--button inside menu-->
+          <a href="Taman Negara National Park.html">National Park</a>
+          <a href="Cameron Highlands.html">Cameron Highlands</a>
+          <a href="Tioman.html">Tioman Island</a>
+          <a href="genting highland.html">Genting Highlands</a>
+        </div>
+      </div>
+      </button>
+
+      <a href="feedback .html">Feedback</a>
+      
+  </nav>
+    
+        <h1>Welcome to Cameron Highlands</h1>
+        <p id="CH">The Cool Escape of Pahang</p>
+    
+    <!--Image Slideshow-->
+    <div class="carousel">
+        <div class="slides">
+            <!--Image of Cameron Highlands-->
+            <img src="image/CH 1.jpg" 
+                 alt="Cameron Highlands">                 
+                
+            <img src="image/CH 2.jpg"
+                 alt="Cameron Highlands"> 
+
+            <img src="image/CH 3.jpg"
+                 alt="Cameron Highlands"> 
+
+            <img src="image/CH 4.jpg"
+                 alt="Cameron Highlands">
+
+            <img src="image/CH 5.jpg" 
+                 alt="Cameron Highlands"> 
+                 
+        </div>
+    </div>
+
+    <!--Content-->
+    <section>
+        <hr>
+        <!--A brief introduction-->
+        <h2>About Cameron Highlands</h2>     
+        <p>
+           Located <b>about 1100-1600 meters above sea level</b> in the Titiwangsa Mountain Range, Cameron Highlands is one of Malaysia's most popular hill destinations. Known for its <b>cool climate, rolling tea plantations, and beautiful flower gardens</b>, this charming highland retreat offers a refreshing escape from the tropical heat.
+        <br>
+        <br>
+            Discovered by British surveyor <b>William Cameron in 1885</b> and later developed during colonial times, the highlands retain a unique blend of English countryside charm and local culture. Today, it remains a favorite spot for locals and tourists seeking relaxation, nature, and adventure.
+        </p>
+        
+    </section>
+
+    <section>
+        <hr>
+        <!--1st Main Content-->
+        <h2>Landscape and Environment</h2>
+        <p>
+            The breathtaking landscape of Cameron Highlands is a harmonious blend of <b>rolling green hills, mist-covered valleys, and cascading waterfalls</b>. The region's fertile soil and cool mountain air create ideal conditions for <b>tea, vegetables, and flowers</b>, earning it the nickname <b>“The Green Bowl of Malaysia.”</b> Lush forests surround the highlands, home to diverse plant and animal species, while scenic viewpoints offer panoramic vistas of terraced farms and mountain ridges. The crisp, refreshing climate not only makes it a perfect agricultural hub but also provides a peaceful escape for those seeking tranquility and natural beauty.
+        </p>
+        
+    </section>
+
+    <section>
+        <hr>
+        <!--2nd Main Content-->
+        <h2>Activities</h2>
+        <ul>
+            <li>
+                <b>Strawberry Farms:</b> Pick fresh strawberries and enjoy the scenic farms in Cameron Highlands.
+            </li>
+
+            <li>
+                <b>Tea Plantations:</b> Walk through rolling tea fields and visit factories to see how tea is made.
+
+            <li>
+                <b>Mossy Forest:</b> Explore the mystical highland forest with its unique moss-covered trees and cool climate.
+            </li>
+
+            <li>
+                <b>Cactus Valley:</b> Explore a colorful garden filled with various cactus species and exotic plants.
+            </li>
+
+            <li>
+                <b>Butterfly and Flower Gardens:</b> Discover colorful butterflies and vibrant flowers in well-maintained gardens.
+            </li>
+        </ul>
+    </section>
+
+    <!--Second Image Slideshow (Activities section)-->
+    <div class="carousel2">
+        <div class="slides2">
+            <img src="image/CH_Strawberry.jpg" alt="Activity 1 - Strawberry Farms">                 
+            <img src="image/CH_Tea Plantations.jpg" alt="Activity 2 - Tea Plantations">
+            <img src="image/CH_Mossy Forest.jpg" alt="Activity 3 - Mossy Forest">
+            <img src="image/CH_Cactus Valley.jpg" alt="Activity 4 - Cactus Valley">
+            <img src="image/CH_Butterfly and Flower Gardens.jpg" alt="Activity 5 - Butterfly and Flower Gardens">
+        </div>
+    </div>
+
+    <section>
+        <hr>
+        <h2>Weather in Cameron Highlands</h2>
+        <div id="weather_cameron"></div> <!--Current Weather-->
+        <div id="forecast_cameron"></div> <!--5 Days Forecast-->
+    </section>
+
+    <section>
+        <hr>
+        <!--Contact-->
+        <h2>Get in Touch</h2>
+        <p>
+            📍 Cameron Highland, 39000, Pahang, Malaysia<br>
+            📧 Email: pkch@pahang.gov.my<br>
+            📞 Phone: 05-4851320<br>
+        </p>
+    </section>
+
+    <script>
+    // JavaScript for Image Slideshow
+    document.addEventListener("DOMContentLoaded", () => {
+      const slides = document.querySelector('.slides');
+      const images = document.querySelectorAll('.slides img');
+      const total = images.length;
+      let index = 0;
+
+      function nextSlide() {
+        index = (index + 1) % total;
+        slides.style.transform = `translateX(${-index * 100}%)`;
+      }
+
+      setInterval(nextSlide, 3000); // changes every 3 seconds
+    });
+
+    // Second JavaScript Image Slideshow (independent)
+    document.addEventListener("DOMContentLoaded", () => {
+        const slides2 = document.querySelector('.slides2');
+        const images2 = document.querySelectorAll('.slides2 img');
+        const total2 = images2.length;
+        let index2 = 0;
+
+        function nextSlide2() {
+            index2 = (index2 + 1) % total2;
+            slides2.style.transform = `translateX(${-index2 * 100}%)`;
+        }
+
+        setInterval(nextSlide2, 3000); // changes every 3 seconds
+    });
+
+    // Weather API
+    const apiKey = "13a6b76c13d30599c827ecef36f6e961";
+
+    // 1. Current weather
+    const currentURL = `https://api.openweathermap.org/data/2.5/weather?q=Tanah Rata&appid=13a6b76c13d30599c827ecef36f6e961&units=metric`;
+
+    fetch(currentURL)
+        .then(response => response.json())
+        .then(data => {
+            // Show current weather data and display temperature(2d.p), condition, humidity, wind speed
+            document.getElementById("weather_cameron").innerHTML = `
+                <div class="weather-card">
+                    <h3>Today's Weather</h3>
+
+                    <img class="weather-icon" 
+                        src="https://openweathermap.org/img/wn/${data.weather[0].icon}@2x.png" 
+                        alt="Weather Icon">
+
+                    <p class="temp">${Math.round(data.main.temp)}°C</p>
+                    <p class="condition">${data.weather[0].description}</p>
+
+                    <div class="details">
+                        <p>Humidity: ${data.main.humidity}%</p>
+                        <p>Wind Speed: ${data.wind.speed} m/s</p>
+                    </div>
+                </div>
+            `;
+        })
+        .catch(err => {
+            document.getElementById("weather_cameron").innerHTML = "Unable to load current weather.";
+        });
+
+    // 2. 5-days forecast
+    const forecastURL = 'https://api.openweathermap.org/data/2.5/forecast?q=Tanah Rata&appid=13a6b76c13d30599c827ecef36f6e961&units=metric';
+
+    fetch(forecastURL)
+        .then(response => response.json())
+        .then(data => {
+            const daily = data.list.filter(item => item.dt_txt.includes("12:00:00")); // pick 12:00 PM each day
+
+            let html = '<h3>5-Days Forecast</h3><div class="forecast-container">';
+
+            daily.forEach(day => {
+                const date = new Date(day.dt_txt).toLocaleDateString("en-MY", {
+                    weekday: "short",
+                    day: "numeric",
+                    month: "short"
+                });
+                // Show temperature(2d.p) and condition
+                html += `
+                    <div class="forecast-card">
+                        <p class="day">${date}</p>
+                        <img src="https://openweathermap.org/img/wn/${day.weather[0].icon}.png" 
+                            class="forecast-icon">
+                        <p class="temp">${Math.round(day.main.temp)}°C</p>  
+                        <p class="condition">${day.weather[0].description}</p>
+                    </div>
+                `;
+            });
+
+            html += `</div>`;
+            document.getElementById("forecast_cameron").innerHTML = html;
+
+        })
+        .catch(err => {
+            document.getElementById("forecast_cameron").innerHTML = "Unable to load 5-day forecast.";
+        });
+    </script>
+
+<p class="disclaimer">This site is for educational purposes only</p>
+
+</body>
+</html>
